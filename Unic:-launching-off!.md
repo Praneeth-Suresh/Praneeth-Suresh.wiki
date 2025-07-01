@@ -10,6 +10,8 @@ _Before we start off, answer this question for yourself: What is your “basic P
 
 _Keep this in mind as we go along._
 
+![Coding in the dark](https://github.com/Praneeth-Suresh/Praneeth-Suresh/blob/main/blog1.png?raw=true)
+
 In the silence of a void-like backdrop, rapid staccato clicks of keys slice through the stillness, each clack resonating like distant raindrops on a tin roof. Amid the rhythmic tapping emerges a solitary, frustrated sigh—a human punctuation that hints at a battle waged against stubborn code or an elusive thought. 
 
 This was me 4 years ago. Staring at Django tutorials at 1 am. I knew recursion, classes, how to surf through Stack Overflow, and not much else. I was building my first application. Turns out, starting isn’t about knowing everything. It’s about using what you’ve ignored.
