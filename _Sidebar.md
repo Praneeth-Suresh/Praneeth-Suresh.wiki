@@ -1,0 +1,9 @@
+[What's this Wiki about?](https://github.com/Praneeth-Suresh/Praneeth-Suresh/wiki)
+
+## **A Developer's Memoir** : my blog
+
+Chapter 1: [Launching Off](https://github.com/Praneeth-Suresh/Praneeth-Suresh/wiki/Unic:-launching-off!)
+
+Chapter 2: [Putting users first](https://github.com/Praneeth-Suresh/Praneeth-Suresh/wiki/Putting-Users-First-Rewrote-Our-Code)
+
+
