@@ -6,4 +6,6 @@ Chapter 1: [Launching Off](https://github.com/Praneeth-Suresh/Praneeth-Suresh/wi
 
 Chapter 2: [Putting users first](https://github.com/Praneeth-Suresh/Praneeth-Suresh/wiki/Putting-Users-First-Rewrote-Our-Code)
 
+Chapter 3: [Best case, Worst case](https://github.com/Praneeth-Suresh/Praneeth-Suresh/wiki/Best-case,-Worst-case)
+
 
