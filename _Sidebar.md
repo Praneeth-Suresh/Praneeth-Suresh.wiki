@@ -8,4 +8,4 @@ Chapter 2: [Putting users first](https://github.com/Praneeth-Suresh/Praneeth-Sur
 
 Chapter 3: [Best case, Worst case](https://github.com/Praneeth-Suresh/Praneeth-Suresh/wiki/Best-case,-Worst-case)
 
-
+Chapter 4: [Tech for society](https://github.com/Praneeth-Suresh/Praneeth-Suresh/wiki/How-to-Turn-Any-Big-Idea-into-Real-Impact)
