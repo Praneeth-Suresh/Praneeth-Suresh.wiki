@@ -1,5 +1,7 @@
 # What's in here?
 
+![Its all about how I think](https://github.com/Praneeth-Suresh/Praneeth-Suresh/blob/main/blog_intro.png?raw=true)
+
 This Wiki is the story behind my projects. This is where I reveal the thought processes behind my projects. Unlike the READMEs, this is not a technical page. Rather, this is a collection of stories behind what I have build. My goal is to give you a glimpse into how  the projects I have worked on have shaped my thought process.
 
 # Acknowledgements
