@@ -6,7 +6,7 @@ _Mnih, Volodymyr, et al. "Playing Atari with Deep Reinforcement Learning." NIPS 
 
 _Vaswani, Ashish, et al. "Attention Is All You Need." Advances in Neural Information Processing Systems, vol. 30, 2017._
 
-_Lecun, Y., Bottou, L., Bengio, Y., & Haffner, P. (1998). Gradient-based learning applied to document recognition. Proceedings of the IEEE, 86(11), 2278–2324. https://doi.org/10.1109/5.726791_
+_Lecun, Y., et al. “Gradient-Based Learning Applied to Document Recognition.” Proceedings of the IEEE, vol. 86, no. 11, 1998, pp. 2278–2324_
 
 The commonality in their papers is the evolution they present from the classical understanding of the field. Each of them presents a new way to look at how computers can learn to do tasks. Often, this novel approach involves making a system more efficient at recognizing patterns.
 
