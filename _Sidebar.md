@@ -11,3 +11,5 @@ Chapter 3: [Best case, Worst case](https://github.com/Praneeth-Suresh/Praneeth-S
 Chapter 4: [Tech for society](https://github.com/Praneeth-Suresh/Praneeth-Suresh/wiki/How-to-Turn-Any-Big-Idea-into-Real-Impact)
 
 ## **Readings in AI** : my reflections about AI Research
+
+[The mental models of deep learning](https://github.com/Praneeth-Suresh/Praneeth-Suresh/wiki/Tracing-the-Mental-Models-of-Deep-Learning:-Lessons-from-Foundational-Papers)
