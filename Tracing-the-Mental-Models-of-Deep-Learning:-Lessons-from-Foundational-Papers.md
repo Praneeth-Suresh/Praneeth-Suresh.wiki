@@ -1,11 +1,12 @@
 Here’s my weekly summary of the papers that I have read in the start of December 2025. The papers are foundational papers in their own fields of AI: 
 
-Cybenko, George. "Approximation by Superpositions of a Sigmoidal Function." Mathematics of Control, Signals and Systems, vol. 2, no. 4, 1989, pp. 303-14.
-Mnih, Volodymyr, et al. "Playing Atari with Deep Reinforcement Learning." NIPS Deep Learning Workshop, 2013.
+_Cybenko, George. "Approximation by Superpositions of a Sigmoidal Function." Mathematics of Control, Signals and Systems, vol. 2, no. 4, 1989, pp. 303-14._
 
-Vaswani, Ashish, et al. "Attention Is All You Need." Advances in Neural Information Processing Systems, vol. 30, 2017.
+_Mnih, Volodymyr, et al. "Playing Atari with Deep Reinforcement Learning." NIPS Deep Learning Workshop, 2013._
 
-Lecun, Y., Bottou, L., Bengio, Y., & Haffner, P. (1998). Gradient-based learning applied to document recognition. Proceedings of the IEEE, 86(11), 2278–2324. https://doi.org/10.1109/5.726791 
+_Vaswani, Ashish, et al. "Attention Is All You Need." Advances in Neural Information Processing Systems, vol. 30, 2017._
+
+_Lecun, Y., Bottou, L., Bengio, Y., & Haffner, P. (1998). Gradient-based learning applied to document recognition. Proceedings of the IEEE, 86(11), 2278–2324. https://doi.org/10.1109/5.726791 _
 
 The commonality in their papers is the evolution they present from the classical understanding of the field. Each of them presents a new way to look at how computers can learn to do tasks. Often, this novel approach involves making a system more efficient at recognizing patterns.
 
