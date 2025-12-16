@@ -1,14 +1,14 @@
 Settling into December 2025, here are the papers that I have been reading:
 
-Vaswani, Ashish, et al. "Attention Is All You Need." Advances in Neural Information Processing Systems, vol. 30, 2017.
+_Vaswani, Ashish, et al. "Attention Is All You Need." Advances in Neural Information Processing Systems, vol. 30, 2017._
 
-Guo, D., Yang, D., Zhang, H. et al. ”DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning”. Nature 645, 633–638 (2025).
+_Guo, D., Yang, D., Zhang, H. et al. ”DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning”. Nature 645, 633–638 (2025)._
 
-Shao, Zhihong, et al. "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models." arXiv preprint arXiv:2402.03300, 2024.
+_Shao, Zhihong, et al. "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models." arXiv preprint arXiv:2402.03300, 2024._
 
-Hu, Edward J., et al. "LoRA: Low-Rank Adaptation of Large Language Models." International Conference on Learning Representations (ICLR), 2022.
+_Hu, Edward J., et al. "LoRA: Low-Rank Adaptation of Large Language Models." International Conference on Learning Representations (ICLR), 2022._
 
-Li, Xiang Lisa, et al. "Diffusion-LM: Improves Controllability and Quality of Text Generation." Advances in Neural Information Processing Systems, vol. 35, 2022, pp. 25508-21.
+_Li, Xiang Lisa, et al. "Diffusion-LM: Improves Controllability and Quality of Text Generation." Advances in Neural Information Processing Systems, vol. 35, 2022, pp. 25508-21._
 
 Notice that this selection of papers is all about Large Language Models (LLMs). The main objective of this week’s reading is to understand the current state of the field of Artificial Intelligence (AI). 
 
