@@ -35,6 +35,8 @@ Nonetheless, previous research into fine-tuning, notably adapter layers, give us
 
 The paper "Diffusion-LM: Improves Controllability and Quality of Text Generation" introduces diffusion as a method to control the outputs of an LLM. It plays a key role in introducing the idea that non-autoregressive methods can be used to augment LLMs. It can be used to change the way in which the task of text generation is approached. 
 
+Based on this paper, practitioners may look to diffusion as a way to replace autoregressive techniques going forward, as the key driver of conversational capability. This could make models more parallelizable because there is no more sequential generation. In addition, the iterative improvement that takes place makes it possible to build in controls to the model. Yet, there is a lot more progress to be made to allow diffusion models to compete with the transformer architecture.
+
 
 ***
 
