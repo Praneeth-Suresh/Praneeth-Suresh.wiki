@@ -15,3 +15,5 @@ Chapter 4: [Tech for society](https://github.com/Praneeth-Suresh/Praneeth-Suresh
 [The mental models of deep learning](https://github.com/Praneeth-Suresh/Praneeth-Suresh/wiki/Tracing-the-Mental-Models-of-Deep-Learning:-Lessons-from-Foundational-Papers)
 
 [The era we live in](https://github.com/Praneeth-Suresh/Praneeth-Suresh/wiki/The-era-we-live-in)
+
+[What exactly are we doing?](https://github.com/Praneeth-Suresh/Praneeth-Suresh/wiki/What-exactly-are-we-doing%3F)
