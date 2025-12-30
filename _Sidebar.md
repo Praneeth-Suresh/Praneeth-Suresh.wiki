@@ -17,3 +17,5 @@ Chapter 4: [Tech for society](https://github.com/Praneeth-Suresh/Praneeth-Suresh
 [The era we live in](https://github.com/Praneeth-Suresh/Praneeth-Suresh/wiki/The-era-we-live-in)
 
 [Intelligence?](https://github.com/Praneeth-Suresh/Praneeth-Suresh/wiki/What-exactly-are-we-doing%3F)
+
+[Peeking Inside the Black Box](https://github.com/Praneeth-Suresh/Praneeth-Suresh/wiki/Peeking-Inside-the-Black-Box)
