@@ -21,3 +21,5 @@ Chapter 4: [Tech for society](https://github.com/Praneeth-Suresh/Praneeth-Suresh
 [Peeking Inside the Black Box](https://github.com/Praneeth-Suresh/Praneeth-Suresh/wiki/Peeking-Inside-the-Black-Box)
 
 [Diving Deep into interpretability](https://github.com/Praneeth-Suresh/Praneeth-Suresh/wiki/More-on-Interpretability)
+
+[From Alchemy to Science](https://github.com/Praneeth-Suresh/Praneeth-Suresh/wiki/From-Alchemy-to-Science)
