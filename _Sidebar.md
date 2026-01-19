@@ -23,3 +23,5 @@ Chapter 4: [Tech for society](https://github.com/Praneeth-Suresh/Praneeth-Suresh
 [Diving Deep into interpretability](https://github.com/Praneeth-Suresh/Praneeth-Suresh/wiki/More-on-Interpretability)
 
 [From Alchemy to Science](https://github.com/Praneeth-Suresh/Praneeth-Suresh/wiki/From-Alchemy-to-Science)
+
+[Approaching the frontiers](https://github.com/Praneeth-Suresh/Praneeth-Suresh/wiki/Approaching-the-frontiers)
